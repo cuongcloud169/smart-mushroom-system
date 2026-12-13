@@ -254,13 +254,13 @@ node tools/simulate-esp32.mjs <API_KEY> 5 http://localhost:8080
 
 | STT | Họ và tên | MSSV | Vai trò | Phụ trách |
 |---|---|---|---|---|
-| 1 | Huỳnh Quốc Cường | 052206000403 | Trưởng nhóm, Backend lõi | Khởi tạo dự án, CSDL + Flyway, JWT, đăng ký/đăng nhập, phân quyền, người dùng; duyệt Pull Request |
+| 1 | Huỳnh Quốc Cường | 052206000403 | Backend lõi | Khởi tạo dự án, CSDL + Flyway, JWT, đăng ký/đăng nhập, phân quyền, người dùng; duyệt Pull Request |
 | 2 | Nguyễn Hoàng Phúc | 080207007955 | Backend IoT | Thiết bị, camera, dữ liệu cảm biến, ngưỡng, cảnh báo, tự động điều khiển, thông báo |
 | 3 | Trần Cao Minh | 080207010772 | Backend nghiệp vụ | Phòng, khay, gói thuê, đơn thuê, mã khay, thu hoạch, giao nhận, báo cáo |
 | 4 | Nguyễn Kim Phong | 038205012341 | Frontend Web | Khung web, đăng nhập, Dashboard, các trang quản lý, báo cáo |
 | 5 | Nguyễn Bùi Dũng | 045205005999 | Web giám sát, Triển khai, Kiểm thử | Giám sát, điều khiển, cảnh báo, thiết bị, cấu hình ngưỡng; Docker; kiểm thử end-to-end |
 | 6 | Trần Nguyễn Hải Duy | 083207009611 | Mobile | App Flutter cho khách hàng |
-| 7 | Võ Duy Thịnh | 056206002399 | IoT | Firmware ESP32, giả lập ESP32, tài liệu IoT |
+| 7 | Võ Duy Thịnh (Trưởng Nhóm) | 056206002399 | IoT | Firmware ESP32, giả lập ESP32, tài liệu IoT |
 
 ---
 
